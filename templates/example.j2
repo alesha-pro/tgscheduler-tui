@@ -1,0 +1,11 @@
+Hello!
+
+Today is {{ now | strftime('%d %B %Y') }}.
+
+{% if announcement %}
+📢 {{ announcement }}
+{% endif %}
+{% if include_footer %}
+—
+Sent automatically via tgscheduler
+{% endif %}
